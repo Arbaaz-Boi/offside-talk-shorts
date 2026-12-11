@@ -1,6 +1,0 @@
-{
- "ok": false,
- "error": "setup_missing: secrets not set: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN",
- "finished": "2026-12-11T19:53:27Z",
- "job": "20261211-1953-step0"
-}
